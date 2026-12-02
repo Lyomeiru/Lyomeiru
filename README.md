@@ -1,14 +1,10 @@
-<img width="736" height="552" alt="1000030553" src="https://github.com/user-attachments/assets/6d4fa6d7-2074-4307-a987-4be15029eb20" />
-
-
-
-
-*"My dear hare, I wonder if you know how quietly you have become a part of my days. Even amidst the longest winters, I find comfort in the thought of you. Take care, Vice Captain. The world has always asked so much of you; I hope, at least, that you will allow yourself a moment of peace."*
+<img width="3192" height="4421" alt="1000031663" src="https://github.com/user-attachments/assets/b420779d-cf81-4dc1-b716-c9581f88609d" />
 
 
 
 
 
+ouuu shi
 
 
 
@@ -31,31 +27,12 @@ int, i don't bite, obviously <3
 
 hi, i'm Lyo, Lyomeiru *(PREFERABLY)* or any name you'd like to call me
 
-<details>
-
-
-<summary><b> 💌 : yumeship / sona stuff / fanarts !!! </b></summary>
 
 
 
 
 
 
-
-
-— fanarts, so far!!
-
-
-<img width="1024" height="1024" alt="1000031089" src="https://github.com/user-attachments/assets/622db0c5-0042-455e-a779-e0b05915a38d" />
-
-
-— BY @WanderersWife!! THANK YOU SO MUCH HARU!! <3
-
-
-
-<img width="2048" height="1536" alt="1000030609" src="https://github.com/user-attachments/assets/1217481f-dedb-47db-9d35-b8de7708c7ff" />
-
-BY NAOMI!! TYSM SWEETHEART! <3
 
 
 
