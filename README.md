@@ -1,13 +1,8 @@
-I don't think people fucking understand the severity of my situation. I have encephalitis, and my health is deteriorating. I genuinely don't know how much time I have left, and the possibility that I might not make it through the next year or two is something I have to live with every single day.
-
-My family is running out of resources. We're struggling to afford what is necessary, debts are accumulating under my parents' names, and the financial pressure is becoming unbearable. I cannot simply pretend that everything is alright when my family's circumstances are falling apart alongside my health.
-
-I'm scared. I'm exhausted. I don't know what the future holds, and I'm tired of having to explain why my situation is serious. This isn't something I chose, nor is it something I can simply overcome through willpower.
-
-Please don't dismiss what I'm going through. I'm not asking for pity. I'm asking to be taken seriously. My circumstances are real, and I don't have the luxury of pretending otherwise.
-Please be mindful of how you speak to me about my health and circumstances. I don't owe anyone an explanation of every medical, financial, or personal detail. I am already carrying more uncertainty than I know how to deal with, and I cannot afford to have my situation turned into an argument, a comparison, or something people feel entitled to judge. Please take what I share seriously and respect my privacy.
+<img width="640" height="213" alt="1000032168" src="https://github.com/user-attachments/assets/43569ae3-b6a8-4930-8221-e1cfbfb12283" />
 
 
+
+🐇  𑁤˖  Ი𐑼 "  Good   night.   Better get some rest,   'cause   tomorrow's   coming, whether   you   like   it   or   not  .  "
 
 
 
@@ -19,7 +14,7 @@ Please be mindful of how you speak to me about my health and circumstances. I do
 
 
 ```diff
-tired.
+slightly tired of interacting first.
 ```
 
   
